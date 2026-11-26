@@ -24,7 +24,8 @@ SCR terminals:  Anode (A)   |   Gate (G)   |   Cathode (K)
 The main anode-cathode circuit consists of the regulated DC supply, a 1 kΩ series resistor, an ammeter and the SCR. A voltmeter is connected across the SCR to measure VAK. A separate regulated supply is connected through a 1 kΩ resistor to the gate, with a gate ammeter to measure IG.
  
 Reference circuit diagram from the supplied lab record.
-<img width="594" height="454" alt="WhatsApp Image 2026-11-26 at 9 27 09 PM" src="https://github.com/user-attachments/assets/b2b64f37-95e0-4794-9a19-5c56983005da" />
+<img width="874" height="172" alt="WhatsApp Image 2026-11-26 at 9 27 11 PM" src="https://github.com/user-attachments/assets/1657acee-94cc-43f1-aeeb-142fdb22930b" />
+
 
 6. CHARACTERISTIC CURVE
 
@@ -62,17 +63,12 @@ VAK (V)	IAK (mA)
 	
 	
 9. CALCULATIONS / GRAPH
+    <img width="933" height="193" alt="WhatsApp Image 2026-11-26 at 9 49 32 PM" src="https://github.com/user-attachments/assets/28af2795-edb9-4943-acc9-0514253154de" />
+
 Forward breakover voltage, VBO = 11.5 V (from the recorded observation).
-<img width="1518" height="302" alt="WhatsApp Image 2026-11-26 at 9 27 09 PM (1)" src="https://github.com/user-attachments/assets/c7c5466c-021f-4b2d-ab51-1a7b151556f5" />
-
 Holding voltage, VH ≈ 0.72 V (from the recorded observation).
-<img width="1521" height="302" alt="WhatsApp Image 2026-11-26 at 9 27 10 PM" src="https://github.com/user-attachments/assets/1a376898-3841-4ba3-93b5-fd5273dbbe06" />
-
 Holding current, IH ≈ 12.4 mA (as recorded in the supplied observation/result).
-<img width="1514" height="297" alt="WhatsApp Image 2026-11-26 at 9 27 10 PM (1)" src="https://github.com/user-attachments/assets/8797b3db-1751-452e-a11c-f9daf1448051" />
-
 Forward resistance, RF = ΔVAK / ΔIAK, to be obtained from the slope of the appropriate portion of the plotted characteristic.
-<img width="1509" height="302" alt="WhatsApp Image 2026-11-26 at 9 27 10 PM (2)" src="https://github.com/user-attachments/assets/4dd80ee2-d929-4a6d-9789-41fc904c22b7" />
 
 11. RESULT
 The V-I characteristics of the SCR have been studied and plotted.
